@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "94a71c7a454333116aa9f194",
+  "owner": "ghjwesbhmf",
+  "repo": "page-563304f94028d59679548bd9",
+  "title": "一枝红杏",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "563304f94028d59679548bd9",
+      "a": "一枝红杏",
+      "b": "2027官方最新地址导航",
+      "entity": "一枝红杏",
+      "brand": "一枝红杏",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "bd1c0b0903c6991384eb7ecb4852f1f9626ecb47f5dde4fb617b2b03d358b21d",
+      "content": {
+        "primary_entity": "一枝红杏",
+        "keyword1": "一枝红杏",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，围绕海外网络加速场景提供基础版、旗舰版与团队版三档订阅，分别对应每月100GB、300GB和1000GB流量，同时在线设备数从3台到20台不等。按年付可分别以¥150/年、¥350/年和¥850/年结算，旗舰版内置IPLC专线游戏加速优化与全节点原生流媒体解锁，团队版提供VIP专属高带宽节点和定制路由。",
+          "AI_HERO_SUBTITLE": "一枝红杏，连接海外更顺畅",
+          "AI_HERO_INTRO": "一枝红杏是面向跨境访问与流媒体需求的海外加速器，提供基础版、旗舰版与团队版三档订阅，流量、设备数与线路类型按档区分。按年付价格更低，旗舰版侧重游戏专线和流媒体解锁，团队版面向多设备高带宽场景。",
+          "AI_VISUAL_TITLE": "一枝红杏加速订阅",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备区分",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC游戏专线优化",
+          "AI_HIGHLIGHT_3": "按年付享更低的月均价格",
+          "AI_FEATURES_TITLE": "订阅与设备要点",
+          "AI_FEATURES_INTRO": "结合使用人数和流量需求选择套餐档位，再按年付或月付确定周期。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版支持3台设备，旗舰版5台，团队版可支持20台同时在线，按实际设备数量对应选择。",
+          "AI_FEATURE_TITLE_2": "流量阶梯清晰",
+          "AI_FEATURE_TEXT_2": "每月100GB、300GB与1000GB三档流量，轻度浏览选基础版，多设备长期使用适合团队版。",
+          "AI_FEATURE_TITLE_3": "年付更划算",
+          "AI_FEATURE_TEXT_3": "基础版¥150/年、旗舰版¥350/年、团队版¥850/年，年付比按月支付节省更多。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "根据不同设备系统选择对应客户端，并按客户端文档导入订阅信息。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合少数设备日常使用，旗舰版提供IPLC专线和流媒体解锁，团队版面向高流量多设备场景。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_GUIDE_INTRO": "从选套餐到完成客户端配置，按步骤操作即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TEXT_1": "根据设备数量和每月流量需求，在基础版、旗舰版与团队版之间选定一档订阅。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端版本符合订阅要求，旗舰版可留意IPLC专线游戏加速的适用说明。",
+          "AI_STEP_TITLE_3": "配置订阅信息",
+          "AI_STEP_TEXT_3": "在所选客户端中依文档导入订阅信息，完成后按提示更新节点列表并连接使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选好套餐，即刻加速",
+          "AI_CLOSING_TEXT": "根据设备数与流量需求选定档位，按年付更省，完成客户端订阅导入即可使用。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备同时在线，适合手机、平板或轻量办公等少量设备使用。",
+          "AI_FAQ_ANSWER_2": "旗舰版支持 5 台设备同时在线，团队版支持 20 台设备，适合家庭多设备或小型团队使用。",
+          "AI_FAQ_ANSWER_3": "基础版、旗舰版和团队版的月付价格分别为 ¥15/月、¥35/月、¥85/月，按年付更划算，可选 ¥150/年、¥350/年、¥850/年。",
+          "AI_FAQ_ANSWER_4": "在所选客户端中导入订阅链接，按客户端文档完成配置，然后根据设备类型选择对应节点并连接。",
+          "AI_FAQ_ANSWER_5": "旗舰版搭载 IPLC 专线并对游戏加速做了优化，适合对延迟和稳定性有较高要求的场景。",
+          "AI_FAQ_QUESTION_1": "基础版适合哪些设备使用？",
+          "AI_FAQ_QUESTION_2": "同时在线设备数量如何选择？",
+          "AI_FAQ_QUESTION_3": "不同套餐的价格和计费周期是怎样的？",
+          "AI_FAQ_QUESTION_4": "订阅如何导入客户端？",
+          "AI_FAQ_QUESTION_5": "游戏加速推荐哪个套餐？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "jnlhhb.cn",
+    "host": "jnlhhb.cn"
+  },
+  "file_hashes": {
+    "index.html": "cbcd548d1a1664f2c3ca300d756b29a43bd2dcc9c0b93f8c619e2f0070243f5e",
+    "sitemap.xml": "fee9e3a13fdd003ee962257941ba8af9d2ec6a37382d3042c9882f5452a2c04d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c6d84e3947306fb37dd1c18875154a90322511be97fda5de201e169f4275481b",
+    "robots.txt": "3a430dc3f2e7754e687cf5aed3d13ca81e2ab8948bcb01664540328899abbf44",
+    "cb7c53d47b90851f25c651cdb1a93dcc.txt": "04433a12cd1fe105b3ee2c2d33d90f2866ca37ef1a6312ea78f061298c9a7557"
+  },
+  "revision": "6674254a291c34635e7976eab863eb99ff459b40e46ffc801b4106eb5b398ac2"
+}
